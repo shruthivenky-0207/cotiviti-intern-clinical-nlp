@@ -1,4 +1,4 @@
-# Cotiviti Intern Assessment — Shruthi Venkataraman
+# Cotiviti Intern Assessment : Shruthi Venkataraman
 
 **Title:** DARA-Claims: Agentic, Explainable AI for Healthcare Payment Integrity  
 **Topic:** Topic 2 — Clinical Decision Making and Pattern Recognition in Health Care  
