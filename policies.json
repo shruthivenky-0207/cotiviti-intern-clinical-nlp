@@ -1,0 +1,96 @@
+[
+  {
+    "policy_id": "LUMBAR_MRI_001",
+    "cpt_code": "72148",
+    "title": "MRI Lumbar Spine Without Contrast \u2013 Medical Necessity Policy",
+    "text": "Magnetic resonance imaging of the lumbar spine without contrast (CPT 72148) is considered medically necessary when the member has completed at least six weeks of conservative therapy, including physical therapy or a supervised home exercise program, without symptom improvement. Imaging is also supported when the medical record documents an objective neurological deficit such as sensory loss, motor weakness, or reflex change consistent with radiculopathy. Imaging prior to completion of conservative therapy is supported only when the record documents red flag symptoms such as new bowel or bladder dysfunction, saddle anesthesia, progressive neurological deficit, suspected malignancy, infection, or fracture. Routine imaging for uncomplicated low back pain without these findings is not supported.",
+    "criteria": [
+      "at least six weeks of conservative therapy or physical therapy",
+      "documented objective neurological deficit such as numbness weakness or reflex change",
+      "red flag symptoms such as bowel or bladder dysfunction, saddle anesthesia, or suspected fracture/infection/malignancy"
+    ],
+    "procedure_keywords": [
+      "mri",
+      "magnetic",
+      "resonance",
+      "imaging"
+    ]
+  },
+  {
+    "policy_id": "KNEE_ARTHRO_002",
+    "cpt_code": "29881",
+    "title": "Knee Arthroscopy with Meniscectomy \u2013 Medical Necessity Policy",
+    "text": "Arthroscopic partial meniscectomy of the knee (CPT 29881) is considered medically necessary when the member has failed at least six weeks of conservative treatment, including activity modification, anti-inflammatory medication, or physical therapy. The medical record must document persistent mechanical symptoms such as locking, catching, or giving way, and imaging (MRI) or a documented positive clinical exam finding must confirm a meniscal tear correlating with the member's symptoms. Arthroscopy performed for isolated osteoarthritis without a correlating meniscal tear is not supported under this policy.",
+    "criteria": [
+      "failed at least six weeks of conservative treatment",
+      "MRI or clinical exam confirms a meniscal tear",
+      "persistent mechanical symptoms such as locking, catching, or giving way"
+    ],
+    "procedure_keywords": [
+      "arthroscopy",
+      "arthroscopic",
+      "meniscectomy"
+    ]
+  },
+  {
+    "policy_id": "PHYS_THERAPY_003",
+    "cpt_code": "97110",
+    "title": "Therapeutic Exercise \u2013 Outpatient Physical Therapy Policy",
+    "text": "Therapeutic exercise services (CPT 97110) require a physician or qualified provider referral and a documented functional limitation impacting activities of daily living. The treating therapist must establish a plan of care with measurable, time-bound functional goals and periodically reassess progress toward those goals. Continued visits beyond the initial evaluation period require documentation of ongoing functional deficit and expected benefit from skilled therapy.",
+    "criteria": [
+      "physician or provider referral on file",
+      "documented functional limitation",
+      "plan of care with measurable functional goals"
+    ],
+    "procedure_keywords": [
+      "therapeutic",
+      "exercise",
+      "therapy"
+    ]
+  },
+  {
+    "policy_id": "COLONOSCOPY_004",
+    "cpt_code": "45378",
+    "title": "Screening and Diagnostic Colonoscopy Policy",
+    "text": "Screening colonoscopy (CPT 45378) is considered medically necessary for average-risk members aged 45 or older, or for members of any age with a documented high-risk family history of colorectal cancer or polyps, provided no colonoscopy has been performed within the preceding ten years (or five years for members with high-risk history). Diagnostic colonoscopy for symptomatic members, such as those with rectal bleeding, iron-deficiency anemia, or a change in bowel habits, is supported regardless of age or screening interval.",
+    "criteria": [
+      "member is age 45 or older, or has high-risk family history",
+      "no colonoscopy performed within the required screening interval",
+      "average or elevated risk status documented in the record"
+    ],
+    "procedure_keywords": [
+      "colonoscopy"
+    ]
+  },
+  {
+    "policy_id": "SLEEP_STUDY_005",
+    "cpt_code": "95810",
+    "title": "In-Laboratory Polysomnography Policy",
+    "text": "In-laboratory polysomnography (CPT 95810) is considered medically necessary when the member presents with symptoms of sleep-disordered breathing, such as habitual snoring, witnessed apneas, or excessive daytime somnolence, and either an unattended home sleep apnea test was attempted and was inconclusive or technically inadequate, or the member has a comorbidity (e.g., significant cardiopulmonary disease, chronic opioid use, or moderate to severe insomnia) that makes home testing unreliable. A signed physician order specifying the clinical indication is required prior to the study.",
+    "criteria": [
+      "symptoms of sleep-disordered breathing such as snoring or daytime somnolence",
+      "failed or inconclusive home sleep apnea test, or a qualifying comorbidity present",
+      "signed physician order specifying clinical indication"
+    ],
+    "procedure_keywords": [
+      "polysomnography",
+      "sleep"
+    ]
+  },
+  {
+    "policy_id": "CGM_006",
+    "cpt_code": "E2103",
+    "title": "Continuous Glucose Monitor \u2013 Durable Medical Equipment Policy",
+    "text": "A continuous glucose monitor (CPT/HCPCS E2103) is considered medically necessary for members with a confirmed diagnosis of type 1 or type 2 diabetes mellitus who are being treated with multiple daily insulin injections or a continuous subcutaneous insulin infusion pump, and who require frequent self-monitoring of blood glucose. The treating provider must document an in-person or telehealth visit within the preceding six months evaluating the member's diabetes management and confirming the insulin regimen. Members managed on oral agents alone without insulin therapy do not meet criteria under this policy.",
+    "criteria": [
+      "confirmed diagnosis of type 1 or type 2 diabetes mellitus",
+      "treated with multiple daily insulin injections or an insulin pump",
+      "provider visit within the preceding six months confirming the regimen"
+    ],
+    "procedure_keywords": [
+      "glucose",
+      "monitor",
+      "cgm"
+    ]
+  }
+]

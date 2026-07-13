@@ -1,0 +1,66 @@
+[
+  {
+    "claim_id": "C-1001",
+    "patient_id": "P-2001",
+    "date_of_service": "2026-06-02",
+    "billed_cpt": "72148",
+    "procedure_description": "MRI lumbar spine without contrast",
+    "clinical_notes": "Patient reports chronic low back pain radiating to the left leg for ten weeks despite completing six weeks of conservative physical therapy without improvement. Exam documents an objective neurological deficit, including diminished sensation, motor weakness, and an absent reflex, representing a clear change from baseline function."
+  },
+  {
+    "claim_id": "C-1002",
+    "patient_id": "P-2002",
+    "date_of_service": "2026-06-04",
+    "billed_cpt": "29881",
+    "procedure_description": "Knee arthroscopy with partial meniscectomy",
+    "clinical_notes": "Patient with two weeks of knee pain after a twisting injury during recreational soccer. Reports occasional catching sensation. No imaging obtained yet and physical therapy has not been attempted."
+  },
+  {
+    "claim_id": "C-1003",
+    "patient_id": "P-2003",
+    "date_of_service": "2026-06-05",
+    "billed_cpt": "97110",
+    "procedure_description": "Therapeutic exercise, outpatient physical therapy",
+    "clinical_notes": "Referral received from Dr. Lee for shoulder pain. Evaluation documents a functional limitation affecting overhead reaching and dressing. Documentation supporting a structured treatment plan with defined objectives has not yet been completed in the chart."
+  },
+  {
+    "claim_id": "C-1004",
+    "patient_id": "P-2004",
+    "date_of_service": "2026-06-06",
+    "billed_cpt": "45378",
+    "procedure_description": "Screening colonoscopy",
+    "clinical_notes": "Fifty-six-year-old member, age 56, is older than the standard screening age threshold and has average risk status with no family history of colorectal cancer. No colonoscopy has been performed within the required ten-year screening interval."
+  },
+  {
+    "claim_id": "C-1005",
+    "patient_id": "P-2005",
+    "date_of_service": "2026-06-07",
+    "billed_cpt": "95810",
+    "procedure_description": "In-laboratory polysomnography",
+    "clinical_notes": "Patient reports snoring, witnessed apneas, and excessive daytime somnolence consistent with sleep-disordered breathing symptoms. No home sleep apnea test has been attempted and no comorbidity is documented. The order has not yet been signed by the physician."
+  },
+  {
+    "claim_id": "C-1006",
+    "patient_id": "P-2006",
+    "date_of_service": "2026-06-08",
+    "billed_cpt": "E2103",
+    "procedure_description": "Continuous glucose monitor",
+    "clinical_notes": "Member has type 2 diabetes managed with metformin and a GLP-1 agonist. No insulin use documented. Last endocrinology visit three months ago confirmed the current oral regimen."
+  },
+  {
+    "claim_id": "C-1007",
+    "patient_id": "P-2004",
+    "date_of_service": "2026-06-08",
+    "billed_cpt": "45378",
+    "procedure_description": "Screening colonoscopy",
+    "clinical_notes": "Fifty-six-year-old member at average risk presenting again for a screening colonoscopy shortly after a prior screening exam on file for the same member."
+  },
+  {
+    "claim_id": "C-1008",
+    "patient_id": "P-2007",
+    "date_of_service": "2026-06-09",
+    "billed_cpt": "29881",
+    "procedure_description": "Diagnostic MRI of the right knee",
+    "clinical_notes": "Documentation describes an outpatient MRI order for knee pain, but the claim was billed under the arthroscopic meniscectomy surgical code."
+  }
+]
